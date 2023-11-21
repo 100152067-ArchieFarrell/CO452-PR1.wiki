@@ -1,32 +1,22 @@
 ## Contents
 This Wiki should contain:
-* List of features
-* Design work/considerations
-* Testing evidence of features being executed
-* Short Evaluation
-***
-## Features
-### Main Features
-
-* 
-
-### Extra Features
-
-* 
-
+* [Team Information and Collaboration](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/#team-information-and-collaboration)
+* [List of features](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Features)
+* [Design work/considerations](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Design)
+* [Testing evidence of features being executed](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Testing)
+* [Short Evaluation](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Evaluation)
 ***
 
-## Feature 1 (name of feature)
+## Team Information and Collaboration
 
-(Feature description)
+[Commit History for the Repository](https://github.com/100152067-ArchieFarrell/CO452-PR1/commits/main)
 
-(Feature images)
+_(Add team information here, such as name, roles and what you've done)_
 
-***
-## Feature 2 (name of feature)
+As a team, we have decided that we will split the work quite evenly so we can complete the project in a timely manner and ensure that it is up to a high standard. This may not be accurately reflected by the commit history as a lot of our work has been done while we are sat in a group and working together so commits may be attributed to just one account but have multiple members of the team contributed to it.
 
-(Feature description)
+Archie Farrell -
 
-(Feature images)
+Charlie Glover -
 
-***
+Natalie O'Callaghan - Design of the game/levels, creation of and updating the Wiki, contributing to the coding of the game
