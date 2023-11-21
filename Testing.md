@@ -11,9 +11,9 @@
 </thead>
 <tbody>
 <tr>
-<td>1. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>1. Test that the game can open/run</td>
+<td>Pressing the "run" button to execute the game's code</td>
+<td>The game opens</td>
 <td>
 (actual result)
 
@@ -24,9 +24,9 @@
 </td>
 </tr>
 <tr>
-<td>2. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>2. Test that the user can view the controls of the game</td>
+<td>Clicking the "Controls" button on the main menu screen</td>
+<td>The user is sent to the "Controls" screen that outlines the game's controls</td>
 <td>
 (actual result)
 
@@ -37,9 +37,9 @@
 </td>
 </tr>
 <tr>
-<td>3. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>3. Test to see if the user can go back to the main menu from the controls screen</td>
+<td>Clicking the "Back" button on t he controls screen</td>
+<td>The user is sent to the main menu screen</td>
 <td>
 (actual result)
 
@@ -50,9 +50,9 @@
 </td>
 </tr>
 <tr>
-<td>4. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>4. Test that the user can start the game</td>
+<td>Clicking the "Start" button on the main menu screen</td>
+<td>The game starts and sends the user into the first level</td>
 <td>
 (actual result)
 
@@ -63,9 +63,9 @@
 </td>
 </tr>
 <tr>
-<td>5. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>5. Test that the player can move</td>
+<td>Using the WASD keys on the keyboard to move the player sprite in different directions</td>
+<td>The player moves in the correct directions</td>
 <td>
 (actual result)
 
@@ -76,9 +76,9 @@
 </td>
 </tr>
 <tr>
-<td>6. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>6. Test that the player can attack</td>
+<td>(Update when controls of the "attack" action have been decided)</td>
+<td>The player carries out an "attack"</td>
 <td>
 (actual result)
 
@@ -89,9 +89,9 @@
 </td>
 </tr>
 <tr>
-<td>7. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>7. Test that the player can collect items</td>
+<td>(Update when collectable items are decided)</td>
+<td>The player can collect items</td>
 <td>
 (actual result)
 
@@ -102,8 +102,8 @@
 </td>
 </tr>
 <tr>
-<td>8. (test)</td>
-<td>(how the test will be carried out)</td>
+<td>8. Test to see if the user can open the inventory</td>
+<td>(Update when the control to open the inventory is decided)</td>
 <td>(expected result)</td>
 <td>
 (actual result)
@@ -115,9 +115,9 @@
 </td>
 </tr>
 <tr>
-<td>9. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>9. Test that the player can use items out of the inventory </td>
+<td>(Update when the control for using items is decided)</td>
+<td>The player can use items</td>
 <td>
 (actual result)
 
@@ -128,8 +128,8 @@
 </td>
 </tr>
 <tr>
-<td>10. (test) </td>
-<td>(how the test will be carried out)</td>
+<td>10. Test to see if the player's health attribute can go down </td>
+<td>Letting the player be attacked by an enemy</td>
 <td>(expected result)</td>
 <td>
 (actual result)
@@ -141,9 +141,9 @@
 </td>
 </tr>
 <tr>
-<td>11. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>11. Test to see if the player's health attribute can go up </td>
+<td>Using an item or picking up a collectable that can restore health </td>
+<td>The player's health goes up (however, keep in mind that it shouldn't go past the max which is likely to be 100)</td>
 <td>
 (actual result)
 
@@ -154,9 +154,9 @@
 </td>
 </tr>
 <tr>
-<td>12. (test)</td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>12. Test that enemies can be attacked/eliminated</td>
+<td>Using the "attack" action as the player on an enemy's hitbox</td>
+<td>The enemy is attacked and/or eliminated</td>
 <td>
 (actual result)
 
@@ -167,9 +167,9 @@
 </td>
 </tr>
 <tr>
-<td>13. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>13. The player can interact with the "shop" </td>
+<td>Moving the player sprite up to the "shop" area (update if a control is needed to access the shop) and selecting items to unlock/purchase</td>
+<td>(update when shop is more developed in design) The shop UI should open and allow for the player to interact</td>
 <td>
 (actual result) 
 
@@ -180,9 +180,9 @@
 </td>
 </tr>
 <tr>
-<td>14. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>14. The player can progress to the second level </td>
+<td>'Completing' the first level/Unlocking the way to the second level</td>
+<td>The player sprite is moved to the second level</td>
 <td>
 (actual result)
 
@@ -193,9 +193,9 @@
 </td>
 </tr>
 <tr>
-<td>15. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>15. Test that the player can complete the game </td>
+<td>After the 'boss' has been defeated, collecting the end item</td>
+<td>The game ends and the player is sent to a "Game Completion" screen</td>
 <td>
 (actual result)
 
@@ -206,9 +206,9 @@
 </td>
 </tr>
 <tr>
-<td>16. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result)</td>
+<td>16. Test that the player can "die"</td>
+<td>Letting the player be attacked until all of their health points are lost</td>
+<td>The player sprite's death animation is played</td>
 <td>
 (actual result)
 
@@ -219,9 +219,9 @@
 </td>
 </tr>
 <tr>
-<td>17. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result) </td>
+<td>17. Test to see if the game over screen appears when the player loses all of their lives </td>
+<td>Letting the player be attacked until all of their health points are lost</td>
+<td>The game over screen is displayed after the player's death animation plays</td>
 <td>
 (actual result)
 
@@ -232,9 +232,9 @@
 </td>
 </tr>
 <tr>
-<td>18. (test) </td>
-<td>(how the test will be carried out)</td>
-<td>(expected result) </td>
+<td>18. Test that the player can close/exit the game </td>
+<td>Clicking the "x" or "close" button on the game's window</td>
+<td>The game is closed</td>
 <td>
 (actual result)
 
