@@ -32,8 +32,7 @@ The player has a health bar that can increase or decrease depending upon differe
 
 The player can collect, store and use items through the use of the inventory system. They are able to open up the inventory through the press of the "e" key and navigate through their items and select the one they want to use.
 
-(Feature images)
-
+![image](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/99d3dc5c-81f4-4411-a450-e89723ade099)
 ***
 ## Enemies (opposition)
 
