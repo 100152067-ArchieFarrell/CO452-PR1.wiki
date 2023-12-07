@@ -25,7 +25,7 @@
 
 The player has a health bar that can increase or decrease depending upon different scenarios in the game. For example, if the player is attacked by an enemy they will lose health and if the player consumes a health-boosting item they will gain health. The maximum amount of health is 100 and when the health bar reaches 0, the player will "die".
 
-(Feature images)
+<img width="70" alt="image" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/8c47a9d8-f175-4e47-8f45-229a1a053e74">
 
 ***
 ## Inventory (Collecting, storing and using items)
