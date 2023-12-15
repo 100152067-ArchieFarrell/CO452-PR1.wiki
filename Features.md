@@ -38,7 +38,7 @@ The player can collect, store and use items through the use of the inventory sys
 ***
 ## Enemies (opposition)
 
-(Feature description)
+The Enemies follow the player and they come in waves. Their Speed and Health are randomly generated when spawned. They attack the player and lower their health.
 
 (Feature images)
 
