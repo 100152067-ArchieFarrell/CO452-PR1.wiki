@@ -316,7 +316,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![#5](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/9c308ebf-f01c-42a8-aa6b-90e495481a6c)
+
 
 </td>
 </tr>
