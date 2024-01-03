@@ -457,7 +457,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Death](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/3043c61e-559b-4f9e-b8da-f3870d30cb03)
+
 
 </td>
 </tr>
@@ -469,7 +470,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Death](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/3043c61e-559b-4f9e-b8da-f3870d30cb03)
+
 
 </td>
 </tr>
