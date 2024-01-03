@@ -380,7 +380,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Health Loss](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/993895e3-1aac-476a-94b5-924ba0fd4a5e)
+
 
 </td>
 </tr>
