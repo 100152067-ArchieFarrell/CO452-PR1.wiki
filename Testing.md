@@ -264,7 +264,6 @@
 </td>
 <td>
 
-![#1](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/699ac21a-d0a2-4dad-9ebc-148034e0dc45)
 
 
 </td>
@@ -303,7 +302,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![#1](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/699ac21a-d0a2-4dad-9ebc-148034e0dc45)
+
 
 </td>
 </tr>
