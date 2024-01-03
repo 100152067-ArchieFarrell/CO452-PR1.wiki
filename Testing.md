@@ -342,7 +342,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Attack and Helath down](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/cee5c2ff-9966-4912-be16-4f25cd797691)
+
 
 </td>
 </tr>
