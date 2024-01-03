@@ -354,7 +354,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Shop,Inv](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/d1948c66-6e9a-40c2-80ee-ba671903e913)
+
 
 </td>
 </tr>
@@ -417,7 +418,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![Shop,Inv](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/d1948c66-6e9a-40c2-80ee-ba671903e913)
+
 
 </td>
 </tr>
