@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td>4. Test that the user can start the game</td>
-<td>Clicking the "Start" button on the main menu screen</td>
+<td>Clicking the "Play" button on the main menu screen</td>
 <td>The game starts and sends the user into the first level</td>
 <td>
 (actual result)
@@ -264,6 +264,7 @@
 </td>
 <td>
 
+![#1](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/bb77b2e0-4eb2-4f5a-a503-e7406f7f9afa)
 
 
 </td>
