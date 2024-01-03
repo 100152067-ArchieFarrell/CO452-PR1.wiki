@@ -433,7 +433,8 @@
 </td>
 <td>
 
-(image/gif/video of testing)
+![l2](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/a0d310d7-f8d5-401a-9e2a-306cba588761)
+
 
 </td>
 </tr>
