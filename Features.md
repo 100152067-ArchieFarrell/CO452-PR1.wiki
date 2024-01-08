@@ -15,7 +15,9 @@
 
 ## Level 1
 
-(Feature description)
+Level 1 takes on a "forest" appearance and is quite simple to navigate. It has a few different paths all leading to the middle of the map where the player originally spawns. When the player first spawns in, they will be put into a "cutscene" of sorts which is more just like informative dialogue presented at the top of the screen, they won't be able to move until this cutscene is over. 
+
+The top left of the map features a shop area which includes a shopkeeper where the player can progress the story and purchase items. The top right of the map has a "lake" to provide more scenery. The bottom left of the map has two "enemy spawning" areas so will be the most "dangerous" area to go towards as a wave starts and the bottom right of the map features the entrance to the "dungeon" which will trigger the second level to start if the player has acquired the key.
 
 ![image](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/a94d69a4-282e-4704-b034-e7bf815f303d)
 
@@ -31,7 +33,7 @@ As the health bar decreases, the colour of it will change to reflect how urgent 
 ***
 ## Inventory (Collecting, storing and using items)
 
-The player can collect, store and use items through the use of the inventory system. They are able to open up the inventory through the press of the "e" key and navigate through their items and select the one they want to use.
+The player can collect, store and use items through the use of the inventory system. Items can be collected by purchasing them through the shop system. The player is able to open up the inventory through the press of the "e" key, navigate through their items and select the one they want to use.
 
 ![image](https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/99d3dc5c-81f4-4411-a450-e89723ade099)
 <img width="256" alt="image" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/f3bbe9ec-ca3f-420b-86eb-afe4dac7606a">
@@ -39,25 +41,25 @@ The player can collect, store and use items through the use of the inventory sys
 ***
 ## Enemies (opposition)
 
-The Enemies follow the player and they come in waves after the player has talked with the shopkeeper once, there will be a break between each wave of about 30 seconds to a minute to give the player time to prepare for the next wave. 
+The Enemies follow the player and they come in waves after the player has talked with the shopkeeper and gone through the shop introduction "cutscene" once, there will be a break between each wave of about 30 seconds to a minute to give the player time to prepare for the next wave. 
 
-The speed and health of the enemies are randomly generated upon spawn and attack the player in order to lower their health. The combat system works by measuring if an enemy is colliding with the player: if the player is attacking and vanquishes the enemy then the enemy will be despawned and if the player isn't attacking then the enemy will take health from the player. 
+The speed and health of the enemies are randomly generated upon spawn and attack the player in order to lower their health. The combat system works by measuring if an enemy is colliding with the player: if the player is attacking and vanquishes the enemy then the enemy will be despawned and if the player isn't attacking then the enemy will lower the player's health. 
 
 (Feature images)
 
 ***
 ## Shop system
 
-The player can purchase items through the shop system in the game, these items will go into their inventory. In order to purchase items, they need to acquire coins which are dropped by enemies. 
+The player can purchase items through the shop system in the game, these items will go into their inventory. In order to purchase items, they need to acquire coins which are dropped by enemies.
 
-The shop offers three items: Health potions, strength potions and a key. Health potions restore some of the players health and cost 10 coins, strength potions give the player a "strength point" (max of 5 strength points starting from a base of 1) which increases their attack damage against enemies and the key to the dungeon costs 100 coins and allow for the player to access the 2nd level.  
+The shop offers three items: Health potions, strength potions and a key. Health potions restore some of the players health and cost 10 coins, strength potions (costing 20 coins) give the player a "strength point" (max of 5 strength points starting from a base of 1) which increases their attack damage against enemies and the key to the dungeon costs 100 coins and allows for the player to access the 2nd level.  
 
 (Feature images)
 
 ***
 ## Level 2 and Boss Battle
 
-The second level is very simple and more of just a "boss room". It takes on the appearance of a dungeon and follows the same dimensions as the first level. The only enemy featured in this level is the boss which is an instance of an enemy with a different appearance, higher health, higher strength and higher speed. Once the player defeats the boss, they will be rewarded with 500 coins (or a "treasure") and the game will then end.
+The second level is very simple and more of just a "boss room". It takes on the appearance of a dungeon and follows the same dimensions as the first level. The only enemy featured in this level is the boss which is an instance of an enemy with a different appearance, higher health, higher strength and higher speed. Once the player defeats the boss, they will be rewarded with 500 coins (or a "treasure") and the game will then end. This level both opens and closes with a "cutscene" to set up the boss battle and provide more story context.
 
 (Feature images)
 
