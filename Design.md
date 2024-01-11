@@ -14,3 +14,11 @@ Following the early concept design, this map was made in Tiled to demonstrate ho
 
 
 ## UML and Planning Diagrams
+
+### Class Diagrams
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/855b7339-5247-4fc8-91e9-2eb8a8df586a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/16b31b32-a5e2-4d83-bf94-bbd520243502">
+  <img alt="Shows class diagrams of the game.">
+</picture>
