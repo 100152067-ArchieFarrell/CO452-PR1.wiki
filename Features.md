@@ -19,7 +19,7 @@ Level 1 takes on a "forest" appearance and is quite simple to navigate. It has a
 
 The top left of the map features a shop area which includes a shopkeeper where the player can progress the story and purchase items. The top right of the map has a "lake" to provide more scenery. The bottom left of the map has two "enemy spawning" areas so will be the most "dangerous" area to go towards as a wave starts and the bottom right of the map features the entrance to the "dungeon" which will trigger the second level to start if the player has acquired the key.
 
-<img height="500" alt="Start of level 2" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/a94d69a4-282e-4704-b034-e7bf815f303d">
+<img height="550" alt="Start of level 2" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/a94d69a4-282e-4704-b034-e7bf815f303d">
 
 ***
 ## Player Health
@@ -63,8 +63,8 @@ The shop offers three items: Health potions, strength potions and a key. Health 
 
 The second level is very simple and more of just a "boss room". It takes on the appearance of a dungeon and follows the same dimensions as the first level. The only enemy featured in this level is the boss which is an instance of an enemy with a different appearance, higher health, higher strength and higher speed. Once the player defeats the boss, they will be rewarded with 500 coins (or a "treasure") and the game will then end. This level both opens and closes with a "cutscene" to set up the boss battle and provide more story context.
 
-<img height="250" alt="Start of level 2" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/7799f7e8-6474-40b5-9b1d-e37a4c657b0b">
+<img height="280" alt="Start of level 2" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/7799f7e8-6474-40b5-9b1d-e37a4c657b0b">
 
-<img height="250" alt="Boss approaching player" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/77e65af5-8361-440c-8b95-3ed0fc488d5d">
+<img height="280" alt="Boss approaching player" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/77e65af5-8361-440c-8b95-3ed0fc488d5d">
 
 ***
