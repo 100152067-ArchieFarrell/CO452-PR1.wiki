@@ -17,10 +17,18 @@ https://docs.google.com/document/d/1Q-cwXNye_-Dxm-wQ8H2nZPU2rz9_4DYN6zZCRTQEe1U/
 
 ## What could be improved / What we could do next time
 
-* Further optimise the game so it can run smoother (currently the game is a bit laggy when running through replit, might just be a replit issue?)
-* Make the game suitable for multiple devices (e.g mobile phone controls)
-* Ensure that finalised / specific planning is done earlier in the project.
+### Game Optimisation:
 
+Were Currently running the game in Repl.it. This allows us to collaborate in real time and push all updates to GitHub. The issue with Repl.it is that the free version is limited with processing power and Memory. We decided to move the game to VS code for our presentation and testing.
+
+
+### Documentation: 
+
+Ensure that the lessons learned, both in terms of collaboration and technical skills, are documented. This can serve as a valuable resource for future projects and also aids in the onboarding of new team members.
+
+### Ensure that finalised / specific planning is done earlier in the project:
+
+When Making our pre planning document as seen in the first section. It would have been beneficial to create the checklist with all the tasks that needed doing at the beginning. Instead we kept adding things and not keeping track which we discovered caused issues between us. So we created a checklist and worked through it.
 ***
 
 ## Conclusion
