@@ -32,3 +32,5 @@ When Making our pre planning document as seen in the first section. It would hav
 ***
 
 ## Conclusion
+
+In Conclusion, we successfully worked as a team to complete the game along with our presentation and wiki. We learnt Pygame a new language none of us have used in the past. We Successfully managed our time correctly and completing all tasks within the given time frame. In future we could plan tasks sooner and not dive straight into creating the game. All in all we are very happy with the product we have created.
