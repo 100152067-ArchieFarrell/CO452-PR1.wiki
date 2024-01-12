@@ -1,9 +1,16 @@
 ## What went well + What was learnt
 
-* Learnt how to collaboratively work on a game project
-* Learnt a lot about pygame.
-* We were quite on top of planning so the project progress was good throughout.
+### Collaborative Work on Game Project:
 
+The team successfully demonstrated the ability to work collaboratively on a game project. Effective collaboration is crucial for the success of any project, and it's commendable that the team was able to navigate through the complexities of working together.
+
+### Learning about Pygame:
+
+The team members actively engaged in learning about Pygame, showcasing a commitment to acquiring new skills and knowledge. This is essential for the growth of individuals and the overall success of the project.
+
+### Effective Planning:
+
+The team's proactive approach to planning contributed significantly to the positive progress of the project. Being on top of planning ensures that goals are set, tasks are well-defined, and there's a clear roadmap for the project's development.
 ***
 
 ## What could be improved / What we could do next time
