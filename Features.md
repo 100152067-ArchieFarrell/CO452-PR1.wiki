@@ -28,9 +28,9 @@ The player has a health bar that can increase or decrease depending upon differe
 
 As the health bar decreases, the colour of it will change to reflect how urgent it is that they use a health potion: it will start at green, go to amber and then red. 
 
-<img width="70" height="65" alt="Full healthbar, green" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/8c47a9d8-f175-4e47-8f45-229a1a053e74">
-<img width="70" height="65" alt="Half healthbar, orange" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/9b159748-84fc-495f-9088-1ddf3488a8d2">
-<img width="70" height="65" alt="Low healthbar, red" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/85d05170-9ecc-4747-a127-25a08df001fb">
+<img height="65" alt="Full healthbar, green" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/98536488/8c47a9d8-f175-4e47-8f45-229a1a053e74">
+<img height="65" alt="Half healthbar, orange" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/9b159748-84fc-495f-9088-1ddf3488a8d2">
+<img height="65" alt="Low healthbar, red" src="https://github.com/100152067-ArchieFarrell/CO452-PR1/assets/145754977/85d05170-9ecc-4747-a127-25a08df001fb">
 
 ***
 ## Inventory (Collecting, storing and using items)
