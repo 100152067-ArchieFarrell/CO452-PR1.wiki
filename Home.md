@@ -5,6 +5,8 @@ This Wiki should contain:
 * [Design work/considerations](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Design)
 * [Testing evidence of features being executed](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Testing)
 * [Short Evaluation](https://github.com/100152067-ArchieFarrell/CO452-PR1/wiki/Evaluation)
+*Useful Links:
+Presentation - https://docs.google.com/presentation/d/18qkF2k2qOW0PqDNt_kV9uXteMynmBv2ukDiEegf8sFE/edit?usp=sharing
 ***
 
 ## Team Information and Collaboration
